@@ -1,0 +1,11 @@
+VERSION "1.0"
+
+BO_ 123 VehicleSpeed: 8 Vector__XXX
+ SG_ VehicleSpeed : 0|8@0+ (0.1,0) [0|25] "km/h"
+
+BO_ 100 GPSData: 8 Vector__XXX
+ SG_ Longitude : 0|8@0+ (1,0) [0|255] "deg"
+ SG_ Latitude : 8|8@0+ (1,0) [0|255] "deg"
+
+BO_ 200 IMUData: 8 Vector__XXX
+ SG_ AccelX : 0|8@0+ (1,0) [0|255] "m/s2"

@@ -1,0 +1,9 @@
+{
+  "serial_ports": ["/tmp/ttyV0", "/tmp/ttyV2", "/tmp/ttyV4"],
+  "can_interface": "vcan0",
+  "tcp_port": 8888,
+  "max_connections": 100,
+  "northbound_ip": "127.0.0.1",
+  "northbound_port": 9999,
+  "dbc_file": "config/vehicle.dbc"
+}
